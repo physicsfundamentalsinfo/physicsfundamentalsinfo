@@ -11,11 +11,29 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 - **169** [calculators](https://physicsfundamentalsinfo.com/calculators/)
 <!-- homepage-stats:end -->
 
-## Popular pages
+## Latest simulators
 
-- [Simple Pendulum Simulator](https://physicsfundamentalsinfo.com/labs/simple-pendulum) — See how the period changes with string length and gravity.
-- [Projectile Motion Calculator](https://physicsfundamentalsinfo.com/calculators/projectile-motion) — Calculate range, maximum height, and time of flight.
-- [Motion Graphs Simulator](https://physicsfundamentalsinfo.com/labs/motion-graphs-simulator) — Compare position, velocity, and acceleration over time.
+<!-- latest-simulators:start -->
+- [Newton's Law of Cooling Simulator](https://physicsfundamentalsinfo.com/labs/newtons-law-of-cooling-simulator)
+- [Full Wave Rectifier Simulator](https://physicsfundamentalsinfo.com/labs/rectifier-simulator)
+- [Semiconductor Simulator](https://physicsfundamentalsinfo.com/labs/semiconductor-simulator)
+<!-- latest-simulators:end -->
+
+## Latest calculators
+
+<!-- latest-calculators:start -->
+- [Power Factor Calculator: kvar and µF](https://physicsfundamentalsinfo.com/calculators/power-factor)
+- [Permeability Calculator (B, H, H/m)](https://physicsfundamentalsinfo.com/calculators/permeability)
+- [Newton's Law of Cooling Calculator](https://physicsfundamentalsinfo.com/calculators/newtons-law-of-cooling)
+<!-- latest-calculators:end -->
+
+## Latest blog posts
+
+<!-- latest-blog-posts:start -->
+- [Power Factor Formula: PF = P/S, the Power Triangle, R/Z and Correction](https://physicsfundamentalsinfo.com/blog/electromagnetism/power-factor/)
+- [Boltzmann Constant Formula: k = R/N\_A Worked Out, the Exact Value and kT](https://physicsfundamentalsinfo.com/blog/thermodynamics/boltzmann-constant/)
+- [Permeability Formula: B/H, Its Unit, the Magnetic Constant and Relative Permeability](https://physicsfundamentalsinfo.com/blog/electromagnetism/permeability-formula/)
+<!-- latest-blog-posts:end -->
 
 ## Find us
 
