@@ -7,24 +7,24 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 <!-- homepage-stats:start -->
 - **220+** [in-depth articles](https://physicsfundamentalsinfo.com/blog/)
 - **2,200+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
-- **177** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
-- **169** [calculators](https://physicsfundamentalsinfo.com/calculators/)
+- **178** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
+- **170** [calculators](https://physicsfundamentalsinfo.com/calculators/)
 <!-- homepage-stats:end -->
 
 ## Latest simulators
 
 <!-- latest-simulators:start -->
+- [Atwood Machine Simulator](https://physicsfundamentalsinfo.com/labs/atwood-machine-simulator)
 - [Newton's Law of Cooling Simulator](https://physicsfundamentalsinfo.com/labs/newtons-law-of-cooling-simulator)
 - [Full Wave Rectifier Simulator](https://physicsfundamentalsinfo.com/labs/rectifier-simulator)
-- [Semiconductor Simulator](https://physicsfundamentalsinfo.com/labs/semiconductor-simulator)
 <!-- latest-simulators:end -->
 
 ## Latest calculators
 
 <!-- latest-calculators:start -->
+- [Atwood Machine Calculator](https://physicsfundamentalsinfo.com/calculators/atwood-machine)
 - [Power Factor Calculator: kvar and µF](https://physicsfundamentalsinfo.com/calculators/power-factor)
 - [Permeability Calculator (B, H, H/m)](https://physicsfundamentalsinfo.com/calculators/permeability)
-- [Newton's Law of Cooling Calculator](https://physicsfundamentalsinfo.com/calculators/newtons-law-of-cooling)
 <!-- latest-calculators:end -->
 
 ## Latest blog posts
