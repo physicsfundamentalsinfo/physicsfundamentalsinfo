@@ -30,9 +30,9 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 ## Latest blog posts
 
 <!-- latest-blog-posts:start -->
+- [Atwood Machine Formula: Acceleration and Tension](https://physicsfundamentalsinfo.com/blog/mechanics/atwood-machine/)
 - [Power Factor Formula: PF = P/S, the Power Triangle, R/Z and Correction](https://physicsfundamentalsinfo.com/blog/electromagnetism/power-factor/)
 - [Boltzmann Constant Formula: k = R/N\_A Worked Out, the Exact Value and kT](https://physicsfundamentalsinfo.com/blog/thermodynamics/boltzmann-constant/)
-- [Permeability Formula: B/H, Its Unit, the Magnetic Constant and Relative Permeability](https://physicsfundamentalsinfo.com/blog/electromagnetism/permeability-formula/)
 <!-- latest-blog-posts:end -->
 
 ## Find us
