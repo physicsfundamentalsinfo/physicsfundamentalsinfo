@@ -7,32 +7,32 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 <!-- homepage-stats:start -->
 - **220+** [in-depth articles](https://physicsfundamentalsinfo.com/blog/)
 - **2,200+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
-- **178** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
-- **170** [calculators](https://physicsfundamentalsinfo.com/calculators/)
+- **179** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
+- **172** [calculators](https://physicsfundamentalsinfo.com/calculators/)
 <!-- homepage-stats:end -->
 
 ## Latest simulators
 
 <!-- latest-simulators:start -->
+- [Hypermetropia Simulator](https://physicsfundamentalsinfo.com/labs/hypermetropia-simulator)
 - [Atwood Machine Simulator](https://physicsfundamentalsinfo.com/labs/atwood-machine-simulator)
 - [Newton's Law of Cooling Simulator](https://physicsfundamentalsinfo.com/labs/newtons-law-of-cooling-simulator)
-- [Full Wave Rectifier Simulator](https://physicsfundamentalsinfo.com/labs/rectifier-simulator)
 <!-- latest-simulators:end -->
 
 ## Latest calculators
 
 <!-- latest-calculators:start -->
+- [Hypermetropia Lens Power Calculator](https://physicsfundamentalsinfo.com/calculators/hypermetropia)
+- [Magnetic Dipole Calculator (m and B)](https://physicsfundamentalsinfo.com/calculators/magnetic-dipole)
 - [Atwood Machine Calculator](https://physicsfundamentalsinfo.com/calculators/atwood-machine)
-- [Power Factor Calculator: kvar and µF](https://physicsfundamentalsinfo.com/calculators/power-factor)
-- [Permeability Calculator (B, H, H/m)](https://physicsfundamentalsinfo.com/calculators/permeability)
 <!-- latest-calculators:end -->
 
 ## Latest blog posts
 
 <!-- latest-blog-posts:start -->
+- [Magnetic Dipole Formula: Moment, Field and Energy](https://physicsfundamentalsinfo.com/blog/electromagnetism/magnetic-dipole-formula/)
 - [Atwood Machine Formula: Acceleration and Tension](https://physicsfundamentalsinfo.com/blog/mechanics/atwood-machine/)
 - [Power Factor Formula: PF = P/S, the Power Triangle, R/Z and Correction](https://physicsfundamentalsinfo.com/blog/electromagnetism/power-factor/)
-- [Boltzmann Constant Formula: k = R/N\_A Worked Out, the Exact Value and kT](https://physicsfundamentalsinfo.com/blog/thermodynamics/boltzmann-constant/)
 <!-- latest-blog-posts:end -->
 
 ## Find us
