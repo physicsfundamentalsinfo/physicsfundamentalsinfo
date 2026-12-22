@@ -7,16 +7,16 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 <!-- homepage-stats:start -->
 - **220+** [in-depth articles](https://physicsfundamentalsinfo.com/blog/)
 - **2,250+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
-- **182** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
+- **184** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
 - **173** [calculators](https://physicsfundamentalsinfo.com/calculators/)
 <!-- homepage-stats:end -->
 
 ## Latest simulators
 
 <!-- latest-simulators:start -->
+- [Mass vs Volume Simulator](https://physicsfundamentalsinfo.com/labs/mass-vs-volume-simulator)
+- [Conductors and Insulators Simulator](https://physicsfundamentalsinfo.com/labs/conductors-and-insulators-simulator)
 - [White Light Simulator](https://physicsfundamentalsinfo.com/labs/white-light-simulator)
-- [Reverberation Simulator](https://physicsfundamentalsinfo.com/labs/reverberation-simulator)
-- [Hypermetropia Simulator](https://physicsfundamentalsinfo.com/labs/hypermetropia-simulator)
 <!-- latest-simulators:end -->
 
 ## Latest calculators
@@ -30,9 +30,9 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 ## Latest blog posts
 
 <!-- latest-blog-posts:start -->
+- [What Is White Light? A Mix of Wavelengths the Eye Calls White](https://physicsfundamentalsinfo.com/blog/waves/white-light/)
 - [What Is the Law of Conservation of Mass? Closed vs Open Systems](https://physicsfundamentalsinfo.com/blog/modern-physics/law-of-conservation-of-mass/)
 - [3rd Kinematic Equation: v² = v0² + 2ax, Derived, Rearranged and Solved](https://physicsfundamentalsinfo.com/blog/kinematics/3rd-kinematic-equation/)
-- [Reverberation: Definition, RT60 and Sabine’s Formula](https://physicsfundamentalsinfo.com/blog/waves/reverberation/)
 <!-- latest-blog-posts:end -->
 
 ## Find us
