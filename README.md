@@ -5,18 +5,18 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 ## What you can find
 
 <!-- homepage-stats:start -->
-- **220+** [in-depth articles](https://physicsfundamentalsinfo.com/blog/)
-- **2,250+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
-- **184** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
+- **230+** [in-depth articles](https://physicsfundamentalsinfo.com/blog/)
+- **2,300+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
+- **186** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
 - **173** [calculators](https://physicsfundamentalsinfo.com/calculators/)
 <!-- homepage-stats:end -->
 
 ## Latest simulators
 
 <!-- latest-simulators:start -->
+- [Rotation vs Revolution Simulator](https://physicsfundamentalsinfo.com/labs/rotation-vs-revolution-simulator)
 - [Mass vs Volume Simulator](https://physicsfundamentalsinfo.com/labs/mass-vs-volume-simulator)
-- [Conductors and Insulators Simulator](https://physicsfundamentalsinfo.com/labs/conductors-and-insulators-simulator)
-- [White Light Simulator](https://physicsfundamentalsinfo.com/labs/white-light-simulator)
+- [Simple Circuit Simulator](https://physicsfundamentalsinfo.com/labs/simple-circuit-simulator)
 <!-- latest-simulators:end -->
 
 ## Latest calculators
@@ -30,9 +30,9 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 ## Latest blog posts
 
 <!-- latest-blog-posts:start -->
+- [Mass vs Volume: What Is the Difference and How Are They Linked?](https://physicsfundamentalsinfo.com/blog/fluids/mass-vs-volume/)
+- [What Are Conductors and Insulators? 14 Materials on One Scale](https://physicsfundamentalsinfo.com/blog/electromagnetism/conductors-and-insulators/)
 - [What Is White Light? A Mix of Wavelengths the Eye Calls White](https://physicsfundamentalsinfo.com/blog/waves/white-light/)
-- [What Is the Law of Conservation of Mass? Closed vs Open Systems](https://physicsfundamentalsinfo.com/blog/modern-physics/law-of-conservation-of-mass/)
-- [3rd Kinematic Equation: v² = v0² + 2ax, Derived, Rearranged and Solved](https://physicsfundamentalsinfo.com/blog/kinematics/3rd-kinematic-equation/)
 <!-- latest-blog-posts:end -->
 
 ## Find us
