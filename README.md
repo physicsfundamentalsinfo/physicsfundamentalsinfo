@@ -7,24 +7,24 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 <!-- homepage-stats:start -->
 - **230+** [in-depth articles](https://physicsfundamentalsinfo.com/blog/)
 - **2,350+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
-- **190** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
-- **175** [calculators](https://physicsfundamentalsinfo.com/calculators/)
+- **192** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
+- **176** [calculators](https://physicsfundamentalsinfo.com/calculators/)
 <!-- homepage-stats:end -->
 
 ## Latest simulators
 
 <!-- latest-simulators:start -->
+- [Wien's Displacement Law Simulator](https://physicsfundamentalsinfo.com/labs/wiens-displacement-law-simulator)
 - [Stress-Strain Curve Simulator](https://physicsfundamentalsinfo.com/labs/stress-strain-curve-simulator)
-- [Magnetization Simulator](https://physicsfundamentalsinfo.com/labs/magnetization-simulator)
-- [Uniform Motion Simulator](https://physicsfundamentalsinfo.com/labs/uniform-motion-simulator)
+- [Wavefront Simulator](https://physicsfundamentalsinfo.com/labs/wavefront-simulator)
 <!-- latest-simulators:end -->
 
 ## Latest calculators
 
 <!-- latest-calculators:start -->
+- [Wavefront Calculator (Phase Lag)](https://physicsfundamentalsinfo.com/calculators/wavefront)
 - [Magnetization Calculator (M, H, B)](https://physicsfundamentalsinfo.com/calculators/magnetization)
 - [Accuracy and Precision Calculator](https://physicsfundamentalsinfo.com/calculators/accuracy-vs-precision)
-- [Reverberation Time Calculator (RT60)](https://physicsfundamentalsinfo.com/calculators/reverberation)
 <!-- latest-calculators:end -->
 
 ## Latest blog posts
