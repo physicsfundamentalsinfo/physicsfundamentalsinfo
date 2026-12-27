@@ -7,32 +7,32 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 <!-- homepage-stats:start -->
 - **230+** [in-depth articles](https://physicsfundamentalsinfo.com/blog/)
 - **2,350+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
-- **192** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
-- **176** [calculators](https://physicsfundamentalsinfo.com/calculators/)
+- **194** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
+- **177** [calculators](https://physicsfundamentalsinfo.com/calculators/)
 <!-- homepage-stats:end -->
 
 ## Latest simulators
 
 <!-- latest-simulators:start -->
+- [Real vs Virtual Image Simulator](https://physicsfundamentalsinfo.com/labs/real-vs-virtual-image-simulator)
+- [Torsion Simulator: Twist a Shaft](https://physicsfundamentalsinfo.com/labs/torsion-formula-simulator)
 - [Wien's Displacement Law Simulator](https://physicsfundamentalsinfo.com/labs/wiens-displacement-law-simulator)
-- [Stress-Strain Curve Simulator](https://physicsfundamentalsinfo.com/labs/stress-strain-curve-simulator)
-- [Wavefront Simulator](https://physicsfundamentalsinfo.com/labs/wavefront-simulator)
 <!-- latest-simulators:end -->
 
 ## Latest calculators
 
 <!-- latest-calculators:start -->
+- [Torsion Calculator: Stress and Twist](https://physicsfundamentalsinfo.com/calculators/torsion-formula)
 - [Wavefront Calculator (Phase Lag)](https://physicsfundamentalsinfo.com/calculators/wavefront)
 - [Magnetization Calculator (M, H, B)](https://physicsfundamentalsinfo.com/calculators/magnetization)
-- [Accuracy and Precision Calculator](https://physicsfundamentalsinfo.com/calculators/accuracy-vs-precision)
 <!-- latest-calculators:end -->
 
 ## Latest blog posts
 
 <!-- latest-blog-posts:start -->
-- [Precision Examples: Measuring How Tightly Readings Agree](https://physicsfundamentalsinfo.com/blog/mechanics/precision-examples/)
-- [Uniform Motion: Equal Steps in Equal Times, However Short](https://physicsfundamentalsinfo.com/blog/kinematics/uniform-motion/)
-- [Simple Circuit: Parts, Diagram and the Open, Closed and Short States](https://physicsfundamentalsinfo.com/blog/electromagnetism/simple-circuit/)
+- [Real vs Virtual Image: The Difference, the Test and the Exceptions](https://physicsfundamentalsinfo.com/blog/waves/real-vs-virtual-image/)
+- [Torsion Formula: Stress, Twist and How to Size a Shaft](https://physicsfundamentalsinfo.com/blog/mechanics/torsion-formula/)
+- [Wien’s Displacement Law: Formula, Constant and the Three Peaks](https://physicsfundamentalsinfo.com/blog/thermodynamics/wiens-displacement-law/)
 <!-- latest-blog-posts:end -->
 
 ## Find us
