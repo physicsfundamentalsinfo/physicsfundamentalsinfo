@@ -5,26 +5,26 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 ## What you can find
 
 <!-- homepage-stats:start -->
-- **230+** [in-depth articles](https://physicsfundamentalsinfo.com/blog/)
-- **2,350+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
-- **194** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
-- **177** [calculators](https://physicsfundamentalsinfo.com/calculators/)
+- **240+** [in-depth articles](https://physicsfundamentalsinfo.com/blog/)
+- **2,400+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
+- **196** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
+- **179** [calculators](https://physicsfundamentalsinfo.com/calculators/)
 <!-- homepage-stats:end -->
 
 ## Latest simulators
 
 <!-- latest-simulators:start -->
+- [Thermal Energy Simulator: Two Gases](https://physicsfundamentalsinfo.com/labs/thermal-energy-simulator)
+- [Classes of Levers Simulator](https://physicsfundamentalsinfo.com/labs/classes-of-levers-simulator)
 - [Real vs Virtual Image Simulator](https://physicsfundamentalsinfo.com/labs/real-vs-virtual-image-simulator)
-- [Torsion Simulator: Twist a Shaft](https://physicsfundamentalsinfo.com/labs/torsion-formula-simulator)
-- [Wien's Displacement Law Simulator](https://physicsfundamentalsinfo.com/labs/wiens-displacement-law-simulator)
 <!-- latest-simulators:end -->
 
 ## Latest calculators
 
 <!-- latest-calculators:start -->
+- [Thermal Energy Calculator with Steps](https://physicsfundamentalsinfo.com/calculators/thermal-energy)
+- [Lever Calculator: Effort and Class](https://physicsfundamentalsinfo.com/calculators/lever)
 - [Torsion Calculator: Stress and Twist](https://physicsfundamentalsinfo.com/calculators/torsion-formula)
-- [Wavefront Calculator (Phase Lag)](https://physicsfundamentalsinfo.com/calculators/wavefront)
-- [Magnetization Calculator (M, H, B)](https://physicsfundamentalsinfo.com/calculators/magnetization)
 <!-- latest-calculators:end -->
 
 ## Latest blog posts
