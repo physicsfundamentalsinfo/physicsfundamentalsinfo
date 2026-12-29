@@ -7,32 +7,32 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 <!-- homepage-stats:start -->
 - **240+** [in-depth articles](https://physicsfundamentalsinfo.com/blog/)
 - **2,400+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
-- **196** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
-- **179** [calculators](https://physicsfundamentalsinfo.com/calculators/)
+- **198** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
+- **181** [calculators](https://physicsfundamentalsinfo.com/calculators/)
 <!-- homepage-stats:end -->
 
 ## Latest simulators
 
 <!-- latest-simulators:start -->
+- [Mechanical Energy Simulator](https://physicsfundamentalsinfo.com/labs/mechanical-energy-simulator)
+- [Electric Potential Energy Simulator](https://physicsfundamentalsinfo.com/labs/electric-potential-energy-simulator)
 - [Thermal Energy Simulator: Two Gases](https://physicsfundamentalsinfo.com/labs/thermal-energy-simulator)
-- [Classes of Levers Simulator](https://physicsfundamentalsinfo.com/labs/classes-of-levers-simulator)
-- [Real vs Virtual Image Simulator](https://physicsfundamentalsinfo.com/labs/real-vs-virtual-image-simulator)
 <!-- latest-simulators:end -->
 
 ## Latest calculators
 
 <!-- latest-calculators:start -->
+- [Mechanical Energy Calculator](https://physicsfundamentalsinfo.com/calculators/mechanical-energy)
+- [Electric Potential Energy Calculator](https://physicsfundamentalsinfo.com/calculators/electric-potential-energy)
 - [Thermal Energy Calculator with Steps](https://physicsfundamentalsinfo.com/calculators/thermal-energy)
-- [Lever Calculator: Effort and Class](https://physicsfundamentalsinfo.com/calculators/lever)
-- [Torsion Calculator: Stress and Twist](https://physicsfundamentalsinfo.com/calculators/torsion-formula)
 <!-- latest-calculators:end -->
 
 ## Latest blog posts
 
 <!-- latest-blog-posts:start -->
+- [What Are the Three Classes of Levers, and What Does Each Cost?](https://physicsfundamentalsinfo.com/blog/mechanics/classes-of-levers/)
+- [What Is Thermal Energy, and How Do You Work It Out?](https://physicsfundamentalsinfo.com/blog/thermodynamics/thermal-energy/)
 - [Real vs Virtual Image: The Difference, the Test and the Exceptions](https://physicsfundamentalsinfo.com/blog/waves/real-vs-virtual-image/)
-- [Torsion Formula: Stress, Twist and How to Size a Shaft](https://physicsfundamentalsinfo.com/blog/mechanics/torsion-formula/)
-- [Wien’s Displacement Law: Formula, Constant and the Three Peaks](https://physicsfundamentalsinfo.com/blog/thermodynamics/wiens-displacement-law/)
 <!-- latest-blog-posts:end -->
 
 ## Find us
