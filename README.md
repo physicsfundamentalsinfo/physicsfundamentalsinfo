@@ -6,33 +6,33 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 
 <!-- homepage-stats:start -->
 - **240+** [in-depth articles](https://physicsfundamentalsinfo.com/blog/)
-- **2,400+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
-- **198** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
-- **181** [calculators](https://physicsfundamentalsinfo.com/calculators/)
+- **2,450+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
+- **199** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
+- **183** [calculators](https://physicsfundamentalsinfo.com/calculators/)
 <!-- homepage-stats:end -->
 
 ## Latest simulators
 
 <!-- latest-simulators:start -->
 - [Mechanical Energy Simulator](https://physicsfundamentalsinfo.com/labs/mechanical-energy-simulator)
+- [Parts of a Wave Simulator](https://physicsfundamentalsinfo.com/labs/parts-of-a-wave-simulator)
 - [Electric Potential Energy Simulator](https://physicsfundamentalsinfo.com/labs/electric-potential-energy-simulator)
-- [Thermal Energy Simulator: Two Gases](https://physicsfundamentalsinfo.com/labs/thermal-energy-simulator)
 <!-- latest-simulators:end -->
 
 ## Latest calculators
 
 <!-- latest-calculators:start -->
+- [kg to Newtons Calculator (kg to N)](https://physicsfundamentalsinfo.com/calculators/kg-to-newtons)
 - [Mechanical Energy Calculator](https://physicsfundamentalsinfo.com/calculators/mechanical-energy)
-- [Electric Potential Energy Calculator](https://physicsfundamentalsinfo.com/calculators/electric-potential-energy)
-- [Thermal Energy Calculator with Steps](https://physicsfundamentalsinfo.com/calculators/thermal-energy)
+- [Parts of a Wave Calculator](https://physicsfundamentalsinfo.com/calculators/parts-of-a-wave)
 <!-- latest-calculators:end -->
 
 ## Latest blog posts
 
 <!-- latest-blog-posts:start -->
+- [What Is Electric Potential Energy, and What Does Its Sign Mean?](https://physicsfundamentalsinfo.com/blog/electromagnetism/electric-potential-energy/)
+- [What Is Mechanical Energy, and What Changes It?](https://physicsfundamentalsinfo.com/blog/mechanics/mechanical-energy/)
 - [What Are the Three Classes of Levers, and What Does Each Cost?](https://physicsfundamentalsinfo.com/blog/mechanics/classes-of-levers/)
-- [What Is Thermal Energy, and How Do You Work It Out?](https://physicsfundamentalsinfo.com/blog/thermodynamics/thermal-energy/)
-- [Real vs Virtual Image: The Difference, the Test and the Exceptions](https://physicsfundamentalsinfo.com/blog/waves/real-vs-virtual-image/)
 <!-- latest-blog-posts:end -->
 
 ## Find us
