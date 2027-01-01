@@ -7,24 +7,24 @@ We publish free physics lessons and tools at [Physics Fundamentals](https://phys
 <!-- homepage-stats:start -->
 - **240+** [in-depth articles](https://physicsfundamentalsinfo.com/blog/)
 - **2,450+** [worked problems](https://physicsfundamentalsinfo.com/resources.html)
-- **200** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
-- **185** [calculators](https://physicsfundamentalsinfo.com/calculators/)
+- **202** [interactive labs](https://physicsfundamentalsinfo.com/labs/)
+- **187** [calculators](https://physicsfundamentalsinfo.com/calculators/)
 <!-- homepage-stats:end -->
 
 ## Latest simulators
 
 <!-- latest-simulators:start -->
+- [Transparent, Translucent, Opaque Lab](https://physicsfundamentalsinfo.com/labs/transparent-translucent-opaque-simulator)
 - [Amplitude vs Frequency Simulator](https://physicsfundamentalsinfo.com/labs/amplitude-vs-frequency-simulator)
-- [Mechanical Energy Simulator](https://physicsfundamentalsinfo.com/labs/mechanical-energy-simulator)
-- [Parts of a Wave Simulator](https://physicsfundamentalsinfo.com/labs/parts-of-a-wave-simulator)
+- [Gauss to Tesla Simulator](https://physicsfundamentalsinfo.com/labs/gauss-to-tesla-simulator)
 <!-- latest-simulators:end -->
 
 ## Latest calculators
 
 <!-- latest-calculators:start -->
+- [Transmittance Calculator](https://physicsfundamentalsinfo.com/calculators/transmittance)
 - [Amplitude vs Frequency Calculator](https://physicsfundamentalsinfo.com/calculators/amplitude-vs-frequency)
-- [kg to Newtons Calculator (kg to N)](https://physicsfundamentalsinfo.com/calculators/kg-to-newtons)
-- [Speed of Light Calculator (mph, km/s)](https://physicsfundamentalsinfo.com/calculators/speed-of-light)
+- [Gauss to Tesla Calculator](https://physicsfundamentalsinfo.com/calculators/gauss-to-tesla)
 <!-- latest-calculators:end -->
 
 ## Latest blog posts
